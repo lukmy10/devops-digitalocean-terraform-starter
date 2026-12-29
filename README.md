@@ -28,8 +28,8 @@ Before running Terraform, you need an active DigitalOcean account and a **Person
 
 ### 1. Generate a Personal Access Token
 1. Log in to the [DigitalOcean Control Panel](https://digitalocean.com).
-2. In the left sidebar, click **API** (under *Manage*).
-3. Under the **Tokens** tab, click **Generate New Token**.
+2. In the left sidebar, click **API** (under *Account*).
+3. Under the **My Tokens** tab, click **Generate New Token**.
 4. Enter a token name (e.g., `terraform-starter`), select **Full Access** (or custom **Read + Write** scopes for Droplets, SSH Keys, and Firewalls), and click **Generate Token**.
 5. Immediately copy the generated token (`digitalocean_token`), as it will not be shown again.
 
