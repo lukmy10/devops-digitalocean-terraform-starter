@@ -55,10 +55,12 @@ Populate `vars.auto.tfvars` with your API token and SSH public key path:
 ```hcl
 digitalocean_token = "YOUR_DIGITALOCEAN_API_TOKEN"
 region             = "fra1"
+vm_size            = "s-1vcpu-2gb"
+image              = "ubuntu-22-04-x64"
 public_key         = "~/.ssh/id_ed25519.pub"
 ```
 
-> **Note on Regions & Sizes:** The default configuration deploys an `s-1vcpu-2gb` Droplet in `fra1` (Frankfurt). You can change `region` (e.g., `ams3`, `lon1`, `nyc1`) or `droplet_size` in `terraform/main.tf` to fit your workload.
+> **Note on Regions, Sizes & Images:** The default configuration deploys an `s-1vcpu-2gb` Droplet running `ubuntu-24-04-x64` in `fra1` (Frankfurt). You can customize `region` (e.g., `ams3`, `lon1`, `nyc1`), `size`, or `image` directly in `vars.auto.tfvars` to fit your workload.
 
 ### 2. Deploy Infrastructure
 Initialize Terraform and apply the configuration:
