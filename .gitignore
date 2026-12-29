@@ -2,5 +2,5 @@
 *.tfstate
 *.tfstate.*
 *.tfvars
-!*.tfvars.example
+!vars.auto.tfvars.example
 .terraform.lock.hcl
