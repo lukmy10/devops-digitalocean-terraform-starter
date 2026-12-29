@@ -1,5 +1,5 @@
 digitalocean_token   = "YOUR_DIGITALOCEAN_API_TOKEN"
-region               = "fra1"
+region               = "lon1"
 size                 = "s-1vcpu-2gb"
 image                = "ubuntu-22-04-x64"
 public_key           = "~/.ssh/id_ed25519.pub"
